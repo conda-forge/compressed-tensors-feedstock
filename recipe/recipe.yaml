@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: compressed-tensors
-  version: "0.20.1"
+  version: "0.21.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: d06d475945d27cb1959a53dd9e3005e0d29237897c56ce3335bb220f9f2fa8ae
+  sha256: a9fd756506145d4e96a69eff86b623d503f47f73e8f5dd97f077fbc4fe18f43f
 
 build:
   number: 0
